@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complete Web Development Bootcamp | EduNova - Education Template</title>
+  <meta name="description" content="Complete Web Development Bootcamp - course details, curriculum and reviews.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts & icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Libraries: Animate.css, AOS, Swiper -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Tailwind CDN (swap for the Tailwind CLI build later, see README) -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <script src="../assets/js/tailwind-config.js"></script>
+
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body id="top" class="bg-white text-slate-600 antialiased font-sans">
+
+<!-- Top bar -->
+<div class="hidden lg:block bg-primary-950 text-slate-300 text-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between">
+    <div class="flex items-center gap-6">
+      <span><i class="bi bi-telephone me-2 text-accent-400"></i>+1 (555) 123-4567</span>
+      <span><i class="bi bi-envelope me-2 text-accent-400"></i>hello@edunova.com</span>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="faq.html" class="hover:text-white transition">Help center</a>
+      <span class="text-white/20">|</span>
+      <a href="#" class="hover:text-white transition" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="hover:text-white transition" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+      <a href="#" class="hover:text-white transition" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="hover:text-white transition" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap lg:flex-nowrap items-center justify-between" aria-label="Global">
+    <a class="flex items-center gap-2.5" href="../index.html" aria-label="EduNova">
+      <span class="grid place-items-center size-10 rounded-xl bg-gradient-to-br from-primary-600 to-primary-400 text-white text-xl shadow-lg shadow-primary-600/30"><i class="bi bi-mortarboard-fill"></i></span>
+      <span class="font-display text-2xl font-bold text-slate-900">Edu<span class="text-primary-600">Nova</span></span>
+    </a>
+
+    <button type="button" class="hs-collapse-toggle lg:hidden size-10 inline-flex justify-center items-center rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50" data-hs-collapse="#nav-menu" aria-controls="nav-menu" aria-label="Toggle navigation">
+      <i class="bi bi-list icon-open text-2xl"></i>
+      <i class="bi bi-x-lg icon-close text-lg"></i>
+    </button>
+
+    <div id="nav-menu" class="hs-collapse hidden overflow-hidden transition-all duration-300 basis-full grow lg:block lg:basis-auto lg:grow-0">
+      <div class="flex flex-col lg:flex-row lg:items-center gap-3 lg:gap-1 mt-4 lg:mt-0 pb-4 lg:pb-0">
+        <a class="nav-link self-start lg:self-auto" href="../index.html">Home</a><a class="nav-link self-start lg:self-auto" href="about.html">About</a><a class="nav-link self-start lg:self-auto active" href="courses.html">Courses</a><a class="nav-link self-start lg:self-auto" href="instructors.html">Instructors</a><a class="nav-link self-start lg:self-auto" href="blog.html">Blog</a><a class="nav-link self-start lg:self-auto" href="contact.html">Contact</a>
+        <div class="flex items-center gap-3 mt-2 lg:mt-0 lg:ms-6">
+          <a href="search.html" class="grid place-items-center size-10 rounded-full text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition" aria-label="Search"><i class="bi bi-search"></i></a>
+          <a href="cart.html" class="relative grid place-items-center size-10 rounded-full text-slate-600 hover:bg-primary-50 hover:text-primary-600 transition" aria-label="Cart"><i class="bi bi-bag"></i><span class="absolute -top-0.5 -end-0.5 grid place-items-center size-[18px] rounded-full bg-accent-500 text-white text-[10px] font-bold">3</span></a>
+          <a href="login.html" class="text-sm font-semibold text-slate-700 hover:text-primary-600 px-2 transition">Log in</a>
+          <a href="register.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary-600 text-white text-sm font-semibold shadow-lg shadow-primary-600/30 hover:bg-primary-700 transition">Sign up <i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<section class="relative overflow-hidden bg-gradient-to-br from-primary-950 via-primary-900 to-primary-700">
+  <div class="absolute inset-0 dots opacity-30"></div>
+  <div class="absolute -top-24 -end-24 size-96 rounded-full bg-accent-500/20 blur-3xl"></div>
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 text-center">
+    <h1 class="font-display text-3xl md:text-4xl max-w-4xl mx-auto font-bold text-white animate__animated animate__fadeInDown">Complete Web Development Bootcamp</h1>
+    
+    <ol class="mt-6 flex flex-wrap items-center justify-center gap-3 text-sm text-primary-200 animate__animated animate__fadeInUp">
+      <li><a href="../index.html" class="hover:text-white">Home</a></li><li class="text-primary-300">/</li><li><a href="courses.html" class="hover:text-white">Courses</a></li><li class="text-primary-300">/</li><li class="text-white font-medium">Complete Web Development Bootcamp</li>
+    </ol>
+  </div>
+  <svg class="absolute bottom-0 inset-x-0 text-white" viewBox="0 0 1440 48" fill="currentColor" preserveAspectRatio="none" aria-hidden="true"><path d="M0 48h1440V16C1200 48 960 0 720 16S240 48 0 16z"/></svg>
+</section>
+
+<section class="py-16 lg:py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-3 gap-10">
+    <div class="lg:col-span-2" data-aos="fade-up">
+      <span class="px-3 py-1 rounded-full bg-primary-50 text-primary-600 text-xs font-semibold">Development</span> <span class="px-3 py-1 rounded-full bg-primary-50 text-primary-600 text-xs font-semibold">Beginner</span>
+      <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-slate-500">
+        <a href="instructor-details.html" class="flex items-center gap-2"><img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=80&h=80&q=80" alt="Sarah Johnson" class="size-9 rounded-full object-cover"><b class="text-slate-700 hover:text-primary-600">Sarah Johnson</b></a>
+        <span class="flex items-center gap-2"><span class="text-accent-500 text-xs inline-flex gap-0.5"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span><b class="text-slate-700">4.9</b>(2.4k reviews)</span>
+        <span><i class="bi bi-people me-1.5 text-primary-500"></i>12,480 students</span>
+      </div>
+      <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1100&h=600&q=80" alt="Complete Web Development Bootcamp" class="mt-8 rounded-3xl w-full h-72 md:h-[26rem] object-cover shadow-lg">
+
+      <div class="mt-10 border-b border-slate-200 flex flex-wrap" role="tablist" aria-label="Tabs"><button type="button" class="tab-line active inline-flex items-center gap-2 px-5 py-3.5 -mb-px border-b-2 border-transparent text-sm font-semibold text-slate-500 hover:text-primary-600 transition" id="dt-0" data-hs-tab="#dp-0" aria-controls="dp-0" role="tab"><i class="bi bi-info-circle"></i>Overview</button><button type="button" class="tab-line inline-flex items-center gap-2 px-5 py-3.5 -mb-px border-b-2 border-transparent text-sm font-semibold text-slate-500 hover:text-primary-600 transition" id="dt-1" data-hs-tab="#dp-1" aria-controls="dp-1" role="tab"><i class="bi bi-list-check"></i>Curriculum</button><button type="button" class="tab-line inline-flex items-center gap-2 px-5 py-3.5 -mb-px border-b-2 border-transparent text-sm font-semibold text-slate-500 hover:text-primary-600 transition" id="dt-2" data-hs-tab="#dp-2" aria-controls="dp-2" role="tab"><i class="bi bi-person"></i>Instructor</button><button type="button" class="tab-line inline-flex items-center gap-2 px-5 py-3.5 -mb-px border-b-2 border-transparent text-sm font-semibold text-slate-500 hover:text-primary-600 transition" id="dt-3" data-hs-tab="#dp-3" aria-controls="dp-3" role="tab"><i class="bi bi-star"></i>Reviews</button></div>
+
+      <div class="mt-8">
+        <div id="dp-0" role="tabpanel" aria-labelledby="dt-0">
+          <h2 class="font-display text-2xl font-bold text-slate-900">Course Description</h2>
+          <p class="mt-4 leading-relaxed">Complete Web Development Bootcamp takes you from first steps to confident results. You will learn the core ideas used by professionals and apply them through practical exercises and real projects you can showcase.</p>
+          <p class="mt-4 leading-relaxed">Each module combines short video lessons, guided practice and instructor feedback, so you always know what to do next and why it matters.</p>
+          <h3 class="mt-8 font-display text-xl font-semibold text-slate-900">What you will learn</h3>
+          <ul class="mt-5 grid sm:grid-cols-2 gap-4 text-slate-600"><li class="flex items-start gap-3"><i class="bi bi-check2-circle text-primary-500 text-lg"></i><span>Build responsive websites from scratch</span></li><li class="flex items-start gap-3"><i class="bi bi-check2-circle text-primary-500 text-lg"></i><span>Write clean, maintainable code</span></li><li class="flex items-start gap-3"><i class="bi bi-check2-circle text-primary-500 text-lg"></i><span>Work with APIs and dynamic data</span></li><li class="flex items-start gap-3"><i class="bi bi-check2-circle text-primary-500 text-lg"></i><span>Use Git and modern dev tools</span></li><li class="flex items-start gap-3"><i class="bi bi-check2-circle text-primary-500 text-lg"></i><span>Deploy projects to the web</span></li><li class="flex items-start gap-3"><i class="bi bi-check2-circle text-primary-500 text-lg"></i><span>Create a job-winning portfolio</span></li></ul>
+        </div>
+        <div id="dp-1" role="tabpanel" aria-labelledby="dt-1" class="hidden">
+          <h2 class="font-display text-2xl font-bold text-slate-900 mb-6">Curriculum</h2><div class="hs-accordion-group space-y-3">
+      <div class="hs-accordion active rounded-2xl border border-slate-200 bg-white transition" id="cur-0">
+        <button type="button" class="hs-accordion-toggle w-full flex items-center justify-between gap-4 px-6 py-4 text-start font-display font-semibold text-slate-900 hover:text-primary-600" aria-controls="cur-c0">Section 1: Getting started
+          <span class="acc-icon grid place-items-center size-8 shrink-0 rounded-full bg-primary-50 text-primary-600 transition"><i class="bi bi-chevron-down text-sm"></i></span></button>
+        <div id="cur-c0" class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300" role="region"><ul class="px-6 pb-3 divide-y divide-slate-100"><li class="flex items-center justify-between py-3 text-sm"><span class="flex items-center gap-3 text-slate-600"><i class="bi bi-play-circle text-primary-500"></i>Introduction to getting started</span><span class="text-slate-400">8:00</span></li><li class="flex items-center justify-between py-3 text-sm"><span class="flex items-center gap-3 text-slate-600"><i class="bi bi-play-circle text-primary-500"></i>Guided walkthrough</span><span class="text-slate-400">11:00</span></li><li class="flex items-center justify-between py-3 text-sm"><span class="flex items-center gap-3 text-slate-600"><i class="bi bi-play-circle text-primary-500"></i>Hands-on practice</span><span class="text-slate-400">14:00</span></li></ul></div>
+      </div>
+      <div class="hs-accordion rounded-2xl border border-slate-200 bg-white transition" id="cur-1">
+        <button type="button" class="hs-accordion-toggle w-full flex items-center justify-between gap-4 px-6 py-4 text-start font-display font-semibold text-slate-900 hover:text-primary-600" aria-controls="cur-c1">Section 2: Core foundations
+          <span class="acc-icon grid place-items-center size-8 shrink-0 rounded-full bg-primary-50 text-primary-600 transition"><i class="bi bi-chevron-down text-sm"></i></span></button>
+        <div id="cur-c1" class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300 hidden" role="region"><ul class="px-6 pb-3 divide-y divide-slate-100"><li class="flex items-center justify-between py-3 text-sm"><span class="flex items-center gap-3 text-slate-600"><i class="bi bi-play-circle text-primary-500"></i>Introduction to core foundations</span><span class="text-slate-400">8:00</span></li><li class="flex items-center justify-between py-3 text-sm"><span class="flex items-center gap-3 text-slate-600"><i class="bi bi-play-circle text-primary-500"></i>Guided walkthrough</span><span class="text-slate-400">11:00</span></li><li class="flex items-center justify-between py-3 text-sm"><span class="flex items-center gap-3 text-slate-600"><i class="bi bi-play-circle text-primary-500"></i>Hands-on practice</span><span class="text-slate-400">14:00</span></li></ul></div>
+      </div>
+      <div class="hs-accordion rounded-2xl border border-slate-200 bg-white transition" id="cur-2">
+        <button type="button" class="hs-accordion-toggle w-full flex items-center justify-between gap-4 px-6 py-4 text-start font-display font-semibold text-slate-900 hover:text-primary-600" aria-controls="cur-c2">Section 3: Building real projects
+          <span class="acc-icon grid place-items-center size-8 shrink-0 rounded-full bg-primary-50 text-primary-600 transition"><i class="bi bi-chevron-down text-sm"></i></span></button>
+        <div id="cur-c2" class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300 hidden" role="region"><ul class="px-6 pb-3 divide-y divide-slate-100"><li class="flex items-center justify-between py-3 text-sm"><span class="flex items-center gap-3 text-slate-600"><i class="bi bi-play-circle text-primary-500"></i>Introduction to building real projects</span><span class="text-slate-400">8:00</span></li><li class="flex items-center justify-between py-3 text-sm"><span class="flex items-center gap-3 text-slate-600"><i class="bi bi-play-circle text-primary-500"></i>Guided walkthrough</span><span class="text-slate-400">11:00</span></li><li class="flex items-center justify-between py-3 text-sm"><span class="flex items-center gap-3 text-slate-600"><i class="bi bi-play-circle text-primary-500"></i>Hands-on practice</span><span class="text-slate-400">14:00</span></li></ul></div>
+      </div>
+      <div class="hs-accordion rounded-2xl border border-slate-200 bg-white transition" id="cur-3">
+        <button type="button" class="hs-accordion-toggle w-full flex items-center justify-between gap-4 px-6 py-4 text-start font-display font-semibold text-slate-900 hover:text-primary-600" aria-controls="cur-c3">Section 4: Launch and career
+          <span class="acc-icon grid place-items-center size-8 shrink-0 rounded-full bg-primary-50 text-primary-600 transition"><i class="bi bi-chevron-down text-sm"></i></span></button>
+        <div id="cur-c3" class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300 hidden" role="region"><ul class="px-6 pb-3 divide-y divide-slate-100"><li class="flex items-center justify-between py-3 text-sm"><span class="flex items-center gap-3 text-slate-600"><i class="bi bi-play-circle text-primary-500"></i>Introduction to launch and career</span><span class="text-slate-400">8:00</span></li><li class="flex items-center justify-between py-3 text-sm"><span class="flex items-center gap-3 text-slate-600"><i class="bi bi-play-circle text-primary-500"></i>Guided walkthrough</span><span class="text-slate-400">11:00</span></li><li class="flex items-center justify-between py-3 text-sm"><span class="flex items-center gap-3 text-slate-600"><i class="bi bi-play-circle text-primary-500"></i>Hands-on practice</span><span class="text-slate-400">14:00</span></li></ul></div>
+      </div></div>
+        </div>
+        <div id="dp-2" role="tabpanel" aria-labelledby="dt-2" class="hidden">
+          <div class="flex flex-col sm:flex-row gap-6 items-start">
+            <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=400&h=400&q=80" alt="Sarah Johnson" class="size-36 rounded-3xl object-cover">
+            <div><h2 class="font-display text-2xl font-bold text-slate-900">Sarah Johnson</h2><p class="text-primary-600 font-medium">Senior Web Developer</p>
+              <p class="mt-4 leading-relaxed">Sarah has taught more than 42K students and loves making complex ideas simple, practical and enjoyable.</p>
+              <a href="instructor-details.html" class="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary-600">View full profile <i class="bi bi-arrow-right"></i></a></div>
+          </div>
+        </div>
+        <div id="dp-3" role="tabpanel" aria-labelledby="dt-3" class="hidden">
+          <div class="grid sm:grid-cols-3 gap-8 items-center mb-8">
+            <div class="text-center p-6 rounded-2xl bg-primary-50"><p class="font-display text-5xl font-bold text-primary-600">4.9</p><div class="mt-2"><span class="text-accent-500 text-xs inline-flex gap-0.5"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span></div><p class="text-sm text-slate-500 mt-1">Course rating</p></div>
+            <div class="sm:col-span-2 space-y-3"><div class="flex items-center gap-3 text-sm"><span class="w-12 text-slate-600">5 <i class="bi bi-star-fill text-accent-500 text-xs"></i></span><div class="grow h-2 rounded-full bg-slate-100 overflow-hidden"><div class="h-full rounded-full bg-accent-500" style="width:78%"></div></div><span class="w-10 text-end text-slate-400">78%</span></div><div class="flex items-center gap-3 text-sm"><span class="w-12 text-slate-600">4 <i class="bi bi-star-fill text-accent-500 text-xs"></i></span><div class="grow h-2 rounded-full bg-slate-100 overflow-hidden"><div class="h-full rounded-full bg-accent-500" style="width:15%"></div></div><span class="w-10 text-end text-slate-400">15%</span></div><div class="flex items-center gap-3 text-sm"><span class="w-12 text-slate-600">3 <i class="bi bi-star-fill text-accent-500 text-xs"></i></span><div class="grow h-2 rounded-full bg-slate-100 overflow-hidden"><div class="h-full rounded-full bg-accent-500" style="width:5%"></div></div><span class="w-10 text-end text-slate-400">5%</span></div><div class="flex items-center gap-3 text-sm"><span class="w-12 text-slate-600">2 <i class="bi bi-star-fill text-accent-500 text-xs"></i></span><div class="grow h-2 rounded-full bg-slate-100 overflow-hidden"><div class="h-full rounded-full bg-accent-500" style="width:1%"></div></div><span class="w-10 text-end text-slate-400">1%</span></div><div class="flex items-center gap-3 text-sm"><span class="w-12 text-slate-600">1 <i class="bi bi-star-fill text-accent-500 text-xs"></i></span><div class="grow h-2 rounded-full bg-slate-100 overflow-hidden"><div class="h-full rounded-full bg-accent-500" style="width:1%"></div></div><span class="w-10 text-end text-slate-400">1%</span></div></div>
+          </div>
+          <div class="space-y-4"><div class="flex gap-4 p-5 rounded-2xl border border-slate-200"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&h=100&q=80" alt="Ayesha Rahman" class="size-12 rounded-full object-cover"><div><div class="flex items-center gap-3"><h4 class="font-display font-semibold text-slate-900">Ayesha Rahman</h4><span class="text-accent-500 text-xs inline-flex gap-0.5"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span></div><p class="mt-2 text-sm text-slate-500 leading-relaxed">Excellent course! The explanations are crystal clear and the practice work is genuinely useful.</p></div></div><div class="flex gap-4 p-5 rounded-2xl border border-slate-200"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&h=100&q=80" alt="Marcus Lee" class="size-12 rounded-full object-cover"><div><div class="flex items-center gap-3"><h4 class="font-display font-semibold text-slate-900">Marcus Lee</h4><span class="text-accent-500 text-xs inline-flex gap-0.5"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span></div><p class="mt-2 text-sm text-slate-500 leading-relaxed">Best investment for my learning this year. The instructor answers questions quickly and kindly.</p></div></div></div>
+        </div>
+      </div>
+    </div>
+    
+      <aside class="lg:sticky lg:top-28 self-start rounded-3xl border border-slate-200 bg-white shadow-xl shadow-primary-600/5 overflow-hidden" data-aos="fade-left">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=700&h=440&q=80" alt="Complete Web Development Bootcamp" class="w-full h-52 object-cover">
+        <div class="p-7">
+          <div class="flex items-end gap-3"><span class="font-display text-4xl font-bold text-primary-600">$49</span><span class="text-slate-400 line-through mb-1">$99</span><span class="mb-1 ms-auto px-2.5 py-1 rounded-md bg-rose-50 text-rose-600 text-xs font-bold">50% OFF</span></div>
+          <p class="mt-2 text-sm text-rose-500"><i class="bi bi-alarm me-1"></i>2 days left at this price!</p>
+          <a href="checkout.html" class="mt-5 block text-center w-full py-3.5 rounded-xl bg-primary-600 text-white font-semibold hover:bg-primary-700 transition shadow-lg shadow-primary-600/30">Enroll Now</a>
+          <a href="cart.html" class="mt-3 block text-center w-full py-3.5 rounded-xl border-2 border-primary-600 text-primary-600 font-semibold hover:bg-primary-50 transition"><i class="bi bi-bag-plus me-2"></i>Add to Cart</a>
+          <button type="button" data-hs-overlay="#demo-modal" class="mt-3 w-full text-sm font-semibold text-slate-500 hover:text-primary-600 transition"><i class="bi bi-calendar-check me-1.5"></i>or book a free demo</button>
+          <p class="mt-4 text-center text-xs text-slate-400">30-day money-back guarantee</p>
+          <h4 class="mt-6 font-display font-semibold text-slate-900">This course includes</h4>
+          <ul class="mt-4 space-y-3 text-sm text-slate-600">
+            <li class="flex justify-between"><span><i class="bi bi-clock me-2 text-primary-500"></i>Duration</span><b>42 hours</b></li>
+            <li class="flex justify-between"><span><i class="bi bi-play-circle me-2 text-primary-500"></i>Lessons</span><b>86</b></li>
+            <li class="flex justify-between"><span><i class="bi bi-bar-chart me-2 text-primary-500"></i>Level</span><b>Beginner</b></li>
+            <li class="flex justify-between"><span><i class="bi bi-globe me-2 text-primary-500"></i>Language</span><b>English</b></li>
+            <li class="flex justify-between"><span><i class="bi bi-award me-2 text-primary-500"></i>Certificate</span><b>Yes</b></li>
+            <li class="flex justify-between"><span><i class="bi bi-infinity me-2 text-primary-500"></i>Access</span><b>Lifetime</b></li>
+          </ul>
+        </div>
+      </aside>
+  </div>
+</section>
+
+<section class="pb-20 lg:pb-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl text-center mx-auto mb-12" data-aos="fade-up">
+  <span class="inline-block px-4 py-1.5 rounded-full bg-primary-50 text-primary-600 text-sm font-semibold mb-4">Related Courses</span>
+  <h2 class="font-display text-3xl md:text-4xl font-bold text-slate-900 leading-tight">You May Also Like</h2>
+  
+</div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8"><article class="group h-full flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-2xl hover:shadow-primary-600/10 hover:-translate-y-1.5 transition duration-300" data-aos="fade-up" data-aos-delay="0"
+  data-title="python programming for everyone" data-inst="sarah johnson" data-cat="Development" data-level="Beginner" data-price="34" data-rating="4.9" data-students="18260" data-order="9">
+  <a href="course-details.html" class="relative block overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=700&h=460&q=80" alt="Python Programming for Everyone" loading="lazy" class="h-52 w-full object-cover group-hover:scale-110 transition duration-700">
+    <span class="absolute top-4 start-4 px-3 py-1 rounded-full bg-white/95 text-primary-600 text-xs font-semibold">Development</span>
+  </a>
+  <div class="p-6 flex flex-col grow">
+    <div class="flex items-center justify-between text-sm">
+      <span class="inline-flex items-center gap-2"><span class="text-accent-500 text-xs inline-flex gap-0.5"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span> <b class="text-slate-800">4.9</b> <span class="text-slate-400">(3.8k)</span></span>
+      <span class="px-2.5 py-0.5 rounded-md bg-accent-100 text-accent-600 text-xs font-semibold">Beginner</span>
+    </div>
+    <h3 class="mt-3 font-display text-lg font-semibold text-slate-900 leading-snug group-hover:text-primary-600 transition"><a href="course-details.html">Python Programming for Everyone</a></h3>
+    <div class="mt-4 flex items-center gap-4 text-sm text-slate-500">
+      <span><i class="bi bi-play-circle me-1.5 text-primary-500"></i>70 lessons</span>
+      <span><i class="bi bi-clock me-1.5 text-primary-500"></i>32h</span>
+    </div>
+    <div class="mt-auto pt-5 border-t border-slate-100 mt-5 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=80&h=80&q=80" alt="Sarah Johnson" loading="lazy" class="size-9 rounded-full object-cover">
+        <span class="text-sm font-medium text-slate-700">Sarah Johnson</span>
+      </div>
+      <div class="text-end leading-none">
+        <span class="font-display text-xl font-bold text-primary-600">$34</span>
+        <span class="block text-xs text-slate-400 line-through mt-1">$68</span>
+      </div>
+    </div>
+  </div>
+</article><article class="group h-full flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-2xl hover:shadow-primary-600/10 hover:-translate-y-1.5 transition duration-300" data-aos="fade-up" data-aos-delay="100"
+  data-title="ui/ux design masterclass with figma" data-inst="daniel carter" data-cat="Design" data-level="Intermediate" data-price="39" data-rating="4.8" data-students="9210" data-order="1">
+  <a href="course-details.html" class="relative block overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=700&h=460&q=80" alt="UI/UX Design Masterclass with Figma" loading="lazy" class="h-52 w-full object-cover group-hover:scale-110 transition duration-700">
+    <span class="absolute top-4 start-4 px-3 py-1 rounded-full bg-white/95 text-primary-600 text-xs font-semibold">Design</span>
+  </a>
+  <div class="p-6 flex flex-col grow">
+    <div class="flex items-center justify-between text-sm">
+      <span class="inline-flex items-center gap-2"><span class="text-accent-500 text-xs inline-flex gap-0.5"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span> <b class="text-slate-800">4.8</b> <span class="text-slate-400">(1.8k)</span></span>
+      <span class="px-2.5 py-0.5 rounded-md bg-accent-100 text-accent-600 text-xs font-semibold">Intermediate</span>
+    </div>
+    <h3 class="mt-3 font-display text-lg font-semibold text-slate-900 leading-snug group-hover:text-primary-600 transition"><a href="course-details.html">UI/UX Design Masterclass with Figma</a></h3>
+    <div class="mt-4 flex items-center gap-4 text-sm text-slate-500">
+      <span><i class="bi bi-play-circle me-1.5 text-primary-500"></i>64 lessons</span>
+      <span><i class="bi bi-clock me-1.5 text-primary-500"></i>28h</span>
+    </div>
+    <div class="mt-auto pt-5 border-t border-slate-100 mt-5 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=80&h=80&q=80" alt="Daniel Carter" loading="lazy" class="size-9 rounded-full object-cover">
+        <span class="text-sm font-medium text-slate-700">Daniel Carter</span>
+      </div>
+      <div class="text-end leading-none">
+        <span class="font-display text-xl font-bold text-primary-600">$39</span>
+        <span class="block text-xs text-slate-400 line-through mt-1">$79</span>
+      </div>
+    </div>
+  </div>
+</article><article class="group h-full flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-2xl hover:shadow-primary-600/10 hover:-translate-y-1.5 transition duration-300" data-aos="fade-up" data-aos-delay="200"
+  data-title="data analytics & business intelligence" data-inst="emily davis" data-cat="Business" data-level="Beginner" data-price="59" data-rating="4.9" data-students="15030" data-order="2">
+  <a href="course-details.html" class="relative block overflow-hidden">
+    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&h=460&q=80" alt="Data Analytics & Business Intelligence" loading="lazy" class="h-52 w-full object-cover group-hover:scale-110 transition duration-700">
+    <span class="absolute top-4 start-4 px-3 py-1 rounded-full bg-white/95 text-primary-600 text-xs font-semibold">Business</span>
+  </a>
+  <div class="p-6 flex flex-col grow">
+    <div class="flex items-center justify-between text-sm">
+      <span class="inline-flex items-center gap-2"><span class="text-accent-500 text-xs inline-flex gap-0.5"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span> <b class="text-slate-800">4.9</b> <span class="text-slate-400">(3.1k)</span></span>
+      <span class="px-2.5 py-0.5 rounded-md bg-accent-100 text-accent-600 text-xs font-semibold">Beginner</span>
+    </div>
+    <h3 class="mt-3 font-display text-lg font-semibold text-slate-900 leading-snug group-hover:text-primary-600 transition"><a href="course-details.html">Data Analytics & Business Intelligence</a></h3>
+    <div class="mt-4 flex items-center gap-4 text-sm text-slate-500">
+      <span><i class="bi bi-play-circle me-1.5 text-primary-500"></i>72 lessons</span>
+      <span><i class="bi bi-clock me-1.5 text-primary-500"></i>36h</span>
+    </div>
+    <div class="mt-auto pt-5 border-t border-slate-100 mt-5 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=80&h=80&q=80" alt="Emily Davis" loading="lazy" class="size-9 rounded-full object-cover">
+        <span class="text-sm font-medium text-slate-700">Emily Davis</span>
+      </div>
+      <div class="text-end leading-none">
+        <span class="font-display text-xl font-bold text-primary-600">$59</span>
+        <span class="block text-xs text-slate-400 line-through mt-1">$119</span>
+      </div>
+    </div>
+  </div>
+</article></div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-primary-950 text-slate-400">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-8">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-4">
+        <a class="flex items-center gap-2.5" href="../index.html">
+          <span class="grid place-items-center size-10 rounded-xl bg-gradient-to-br from-primary-500 to-primary-300 text-white text-xl"><i class="bi bi-mortarboard-fill"></i></span>
+          <span class="font-display text-2xl font-bold text-white">Edu<span class="text-primary-300">Nova</span></span>
+        </a>
+        <p class="mt-5 leading-relaxed">Quality education for everyone, everywhere. Learn from industry experts and unlock new opportunities at your own pace.</p>
+        <div class="mt-6 flex gap-3">
+          <a href="#" class="grid place-items-center size-10 rounded-full bg-white/5 hover:bg-primary-600 hover:text-white transition" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="grid place-items-center size-10 rounded-full bg-white/5 hover:bg-primary-600 hover:text-white transition" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="grid place-items-center size-10 rounded-full bg-white/5 hover:bg-primary-600 hover:text-white transition" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="grid place-items-center size-10 rounded-full bg-white/5 hover:bg-primary-600 hover:text-white transition" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="lg:col-span-2">
+        <h4 class="font-display font-semibold text-white mb-5">Explore</h4>
+        <ul class="space-y-3 text-sm">
+          <li><a class="hover:text-white transition" href="about.html">About Us</a></li>
+          <li><a class="hover:text-white transition" href="courses.html">All Courses</a></li>
+          <li><a class="hover:text-white transition" href="instructors.html">Instructors</a></li>
+          <li><a class="hover:text-white transition" href="blog.html">Blog</a></li>
+          <li><a class="hover:text-white transition" href="faq.html">FAQ</a></li>
+          <li><a class="hover:text-white transition" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="lg:col-span-2">
+        <h4 class="font-display font-semibold text-white mb-5">Categories</h4>
+        <ul class="space-y-3 text-sm"><li><a class="hover:text-white transition" href="search.html?cat=Development">Development</a></li><li><a class="hover:text-white transition" href="search.html?cat=Design">Design</a></li><li><a class="hover:text-white transition" href="search.html?cat=Business">Business</a></li><li><a class="hover:text-white transition" href="search.html?cat=Science">Science</a></li><li><a class="hover:text-white transition" href="search.html?cat=Mathematics">Mathematics</a></li><li><a class="hover:text-white transition" href="search.html?cat=Language">Language</a></li></ul>
+      </div>
+      <div class="lg:col-span-4">
+        <h4 class="font-display font-semibold text-white mb-5">Newsletter</h4>
+        <p class="text-sm leading-relaxed">Get weekly learning tips and exclusive course offers straight to your inbox.</p>
+        <form class="mt-5 flex gap-2" action="#" onsubmit="return false">
+          <label for="footer-email" class="sr-only">Email address</label>
+          <input id="footer-email" type="email" placeholder="Your email address" class="min-w-0 grow rounded-xl bg-white/5 border-white/10 text-white placeholder:text-slate-500 text-sm focus:border-primary-400 focus:ring-primary-400">
+          <button class="shrink-0 grid place-items-center size-11 rounded-xl bg-accent-500 text-white hover:bg-accent-600 transition" aria-label="Subscribe"><i class="bi bi-send"></i></button>
+        </form>
+        <ul class="mt-6 space-y-2 text-sm">
+          <li><i class="bi bi-geo-alt text-accent-400 me-2"></i>245 Learning Avenue, New York, NY</li>
+          <li><i class="bi bi-telephone text-accent-400 me-2"></i>+1 (555) 123-4567</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm">
+      <p>&copy; 2026 EduNova. All rights reserved.</p>
+      <p class="space-x-5"><a href="privacy.html" class="hover:text-white">Privacy Policy</a><a href="terms.html" class="hover:text-white">Terms of Use</a><a href="become-instructor.html" class="hover:text-white">Teach with us</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Free demo modal (Preline overlay) -->
+<div id="demo-modal" class="hs-overlay hidden size-full fixed top-0 start-0 z-[80] overflow-x-hidden overflow-y-auto pointer-events-none" role="dialog" tabindex="-1" aria-labelledby="demo-modal-label">
+  <div class="m-4 sm:max-w-lg sm:w-full sm:mx-auto min-h-[calc(100%-2rem)] flex items-center">
+    <div class="modal-card w-full pointer-events-auto bg-white rounded-3xl shadow-2xl overflow-hidden">
+      <div class="relative bg-gradient-to-r from-primary-700 to-primary-500 px-8 py-7">
+        <h3 id="demo-modal-label" class="font-display text-2xl font-bold text-white">Book a Free Demo Class</h3>
+        <p class="mt-1 text-sm text-primary-100">Tell us a bit about you and we will get back within 24 hours.</p>
+        <button type="button" class="absolute top-4 end-4 grid place-items-center size-9 rounded-full bg-white/15 text-white hover:bg-white/30 transition" aria-label="Close" data-hs-overlay="#demo-modal"><i class="bi bi-x-lg"></i></button>
+      </div>
+      <form class="p-8 space-y-4" action="#" onsubmit="return false">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div><label class="block text-sm font-medium text-slate-700 mb-1.5">Full name</label><input type="text" class="w-full rounded-xl border-slate-200 text-sm focus:border-primary-500 focus:ring-primary-500" placeholder="John Doe"></div>
+          <div><label class="block text-sm font-medium text-slate-700 mb-1.5">Phone</label><input type="tel" class="w-full rounded-xl border-slate-200 text-sm focus:border-primary-500 focus:ring-primary-500" placeholder="+1 555 000 000"></div>
+        </div>
+        <div><label class="block text-sm font-medium text-slate-700 mb-1.5">Email</label><input type="email" class="w-full rounded-xl border-slate-200 text-sm focus:border-primary-500 focus:ring-primary-500" placeholder="you@example.com"></div>
+        <div><label class="block text-sm font-medium text-slate-700 mb-1.5">Interested in</label>
+          <select class="w-full rounded-xl border-slate-200 text-sm focus:border-primary-500 focus:ring-primary-500"><option>Web Development</option><option>UI/UX Design</option><option>Data Analytics</option><option>Digital Marketing</option><option>Languages</option></select></div>
+        <button class="w-full py-3.5 rounded-xl bg-primary-600 text-white font-semibold hover:bg-primary-700 transition shadow-lg shadow-primary-600/30">Reserve My Seat</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Back to top -->
+<a href="#top" class="fixed bottom-6 end-6 z-40 grid place-items-center size-11 rounded-full bg-primary-600 text-white shadow-lg hover:bg-primary-700 transition" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/preline@2.7.0/dist/preline.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="../assets/js/main.js"></script>
+
+</body>
+</html>
